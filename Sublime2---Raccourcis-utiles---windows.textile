@@ -113,3 +113,5 @@ h3. SideBarEnhancements
 | *Ctrl+T* | nouveau fichier | conflit avec "transposer" |
 | *F12* | ouvrir dans le navigateur internet par défaut |
 | *F2* | renommer | conflit avec "favoris suivant" |
+
+"GitHub link":https://gist.github.com/spyl94/3963465
