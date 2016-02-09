@@ -1,1 +1,1 @@
-Welcome to the dihaw-docs wiki!
+### Welcome to the dihaw wiki!
